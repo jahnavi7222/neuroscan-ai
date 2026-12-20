@@ -1,0 +1,49 @@
+# Data & weights (OASIS terms forbid redistribution)
+datasets/
+data/samples/
+*.onnx
+*.pth
+*.pt
+*.ckpt
+ml/runs/
+ml/artifacts/
+services/api/models/*
+!services/api/models/.gitkeep
+
+# Source material kept local
+*.pptx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.mypy_cache/
+
+# Node
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+*.pem
+gcp-key*.json
+kaggle.json
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Supabase local
+supabase/.branches
+supabase/.temp

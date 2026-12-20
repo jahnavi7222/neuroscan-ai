@@ -1,0 +1,22 @@
+{
+  "name": "neuroscan-ai",
+  "private": true,
+  "description": "Optimized AI model for Alzheimer's disease prediction using MRI — monorepo tooling",
+  "type": "module",
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "test:db": "node --test supabase/tests/rls.test.mjs",
+    "dev:web": "npm run dev --workspace apps/web",
+    "build:web": "npm run build --workspace apps/web",
+    "db:bundle": "node scripts/bundle-sql.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@electric-sql/pglite-pgvector": "^0.1.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

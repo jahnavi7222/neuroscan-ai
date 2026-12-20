@@ -1,0 +1,59 @@
+{
+  "dataset": "synthetic",
+  "total_images": 288,
+  "splits": {
+    "train": {
+      "images": 192,
+      "subjects": 32,
+      "per_class": {
+        "NonDemented": 48,
+        "VeryMildDemented": 48,
+        "MildDemented": 48,
+        "ModerateDemented": 48
+      },
+      "subjects_per_class": {
+        "NonDemented": 8,
+        "VeryMildDemented": 8,
+        "MildDemented": 8,
+        "ModerateDemented": 8
+      }
+    },
+    "val": {
+      "images": 48,
+      "subjects": 8,
+      "per_class": {
+        "NonDemented": 12,
+        "VeryMildDemented": 12,
+        "MildDemented": 12,
+        "ModerateDemented": 12
+      },
+      "subjects_per_class": {
+        "NonDemented": 2,
+        "VeryMildDemented": 2,
+        "MildDemented": 2,
+        "ModerateDemented": 2
+      }
+    },
+    "test": {
+      "images": 48,
+      "subjects": 8,
+      "per_class": {
+        "NonDemented": 12,
+        "VeryMildDemented": 12,
+        "MildDemented": 12,
+        "ModerateDemented": 12
+      },
+      "subjects_per_class": {
+        "NonDemented": 2,
+        "VeryMildDemented": 2,
+        "MildDemented": 2,
+        "ModerateDemented": 2
+      }
+    }
+  },
+  "subject_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  }
+}

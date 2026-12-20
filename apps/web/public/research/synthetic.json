@@ -1,0 +1,759 @@
+{
+ "dataset": "synthetic",
+ "version": "0.0.1-smoke",
+ "generated_at": "2026-12-19T14:40:14.082254+00:00",
+ "classes": [
+  "NonDemented",
+  "VeryMildDemented",
+  "MildDemented",
+  "ModerateDemented"
+ ],
+ "split_summary": {
+  "dataset": "synthetic",
+  "total_images": 288,
+  "splits": {
+   "train": {
+    "images": 192,
+    "subjects": 32,
+    "per_class": {
+     "NonDemented": 48,
+     "VeryMildDemented": 48,
+     "MildDemented": 48,
+     "ModerateDemented": 48
+    },
+    "subjects_per_class": {
+     "NonDemented": 8,
+     "VeryMildDemented": 8,
+     "MildDemented": 8,
+     "ModerateDemented": 8
+    }
+   },
+   "val": {
+    "images": 48,
+    "subjects": 8,
+    "per_class": {
+     "NonDemented": 12,
+     "VeryMildDemented": 12,
+     "MildDemented": 12,
+     "ModerateDemented": 12
+    },
+    "subjects_per_class": {
+     "NonDemented": 2,
+     "VeryMildDemented": 2,
+     "MildDemented": 2,
+     "ModerateDemented": 2
+    }
+   },
+   "test": {
+    "images": 48,
+    "subjects": 8,
+    "per_class": {
+     "NonDemented": 12,
+     "VeryMildDemented": 12,
+     "MildDemented": 12,
+     "ModerateDemented": 12
+    },
+    "subjects_per_class": {
+     "NonDemented": 2,
+     "VeryMildDemented": 2,
+     "MildDemented": 2,
+     "ModerateDemented": 2
+    }
+   }
+  },
+  "subject_overlap": {
+   "train_val": 0,
+   "train_test": 0,
+   "val_test": 0
+  }
+ },
+ "leakage": null,
+ "ensemble_weights": {
+  "resnet18": 0.2,
+  "swin_tiny": 0.8
+ },
+ "models": {
+  "resnet18": {
+   "params": 11178564,
+   "cpu_latency_ms": 92.34,
+   "best_epoch": 3,
+   "temperature": 0.05,
+   "history": [
+    {
+     "epoch": 1,
+     "train_loss": 1.32875,
+     "train_acc": 0.41146,
+     "val_loss": 1.23793,
+     "val_acc": 0.875,
+     "val_macro_f1": 0.87056,
+     "lr": 0.0003,
+     "seconds": 47.0
+    },
+    {
+     "epoch": 2,
+     "train_loss": 1.05208,
+     "train_acc": 0.84896,
+     "val_loss": 1.14883,
+     "val_acc": 0.85417,
+     "val_macro_f1": 0.84061,
+     "lr": 0.000225,
+     "seconds": 36.0
+    },
+    {
+     "epoch": 3,
+     "train_loss": 0.7989,
+     "train_acc": 0.96875,
+     "val_loss": 0.90614,
+     "val_acc": 1.0,
+     "val_macro_f1": 1.0,
+     "lr": 7.500000000000002e-05,
+     "seconds": 32.0
+    },
+    {
+     "epoch": 4,
+     "train_loss": 0.69383,
+     "train_acc": 0.96354,
+     "val_loss": 0.66975,
+     "val_acc": 1.0,
+     "val_macro_f1": 1.0,
+     "lr": 0.0,
+     "seconds": 32.1
+    }
+   ],
+   "test": {
+    "n": 48,
+    "accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "macro_specificity": 1.0,
+    "weighted_f1": 1.0,
+    "macro_auc_ovr": 1.0,
+    "cross_entropy": 0.0026,
+    "ece": 0.0026,
+    "per_class": {
+     "NonDemented": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "auc": 1.0,
+      "support": 12
+     },
+     "VeryMildDemented": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "auc": 1.0,
+      "support": 12
+     },
+     "MildDemented": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "auc": 1.0,
+      "support": 12
+     },
+     "ModerateDemented": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "auc": 1.0,
+      "support": 12
+     }
+    },
+    "confusion_matrix": [
+     [
+      12,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      12,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      12,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      12
+     ]
+    ],
+    "classes": [
+     "NonDemented",
+     "VeryMildDemented",
+     "MildDemented",
+     "ModerateDemented"
+    ]
+   },
+   "test_uncalibrated_ece": 0.5914,
+   "roc": {
+    "NonDemented": {
+     "fpr": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "tpr": [
+      0.0,
+      0.0833,
+      1.0,
+      1.0
+     ]
+    },
+    "VeryMildDemented": {
+     "fpr": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "tpr": [
+      0.0,
+      0.0833,
+      1.0,
+      1.0
+     ]
+    },
+    "MildDemented": {
+     "fpr": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "tpr": [
+      0.0,
+      0.0833,
+      1.0,
+      1.0
+     ]
+    },
+    "ModerateDemented": {
+     "fpr": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "tpr": [
+      0.0,
+      0.0833,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "test_3class": {
+    "n": 48,
+    "accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "macro_specificity": 1.0,
+    "weighted_f1": 1.0,
+    "macro_auc_ovr": 1.0,
+    "cross_entropy": 0.6469,
+    "ece": 0.4611,
+    "per_class": {
+     "NonDemented": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "auc": 1.0,
+      "support": 12
+     },
+     "VeryMildDemented": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "auc": 1.0,
+      "support": 12
+     },
+     "Mild+ModerateDemented": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "auc": 1.0,
+      "support": 24
+     }
+    },
+    "confusion_matrix": [
+     [
+      12,
+      0,
+      0
+     ],
+     [
+      0,
+      12,
+      0
+     ],
+     [
+      0,
+      0,
+      24
+     ]
+    ],
+    "classes": [
+     "NonDemented",
+     "VeryMildDemented",
+     "Mild+ModerateDemented"
+    ]
+   },
+   "train_minutes": 2.45,
+   "gpu": null
+  },
+  "swin_tiny": {
+   "params": 27522430,
+   "cpu_latency_ms": 340.33,
+   "best_epoch": 1,
+   "temperature": 0.079,
+   "history": [
+    {
+     "epoch": 1,
+     "train_loss": 1.02032,
+     "train_acc": 0.65625,
+     "val_loss": 0.13038,
+     "val_acc": 1.0,
+     "val_macro_f1": 1.0,
+     "lr": 0.0001,
+     "seconds": 110.8
+    },
+    {
+     "epoch": 2,
+     "train_loss": 0.46011,
+     "train_acc": 0.97396,
+     "val_loss": 0.10176,
+     "val_acc": 1.0,
+     "val_macro_f1": 1.0,
+     "lr": 5e-05,
+     "seconds": 99.5
+    },
+    {
+     "epoch": 3,
+     "train_loss": 0.38767,
+     "train_acc": 1.0,
+     "val_loss": 0.06149,
+     "val_acc": 1.0,
+     "val_macro_f1": 1.0,
+     "lr": 0.0,
+     "seconds": 98.1
+    }
+   ],
+   "test": {
+    "n": 48,
+    "accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "macro_specificity": 1.0,
+    "weighted_f1": 1.0,
+    "macro_auc_ovr": 1.0,
+    "cross_entropy": -0.0,
+    "ece": 0.0,
+    "per_class": {
+     "NonDemented": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "auc": 1.0,
+      "support": 12
+     },
+     "VeryMildDemented": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "auc": 1.0,
+      "support": 12
+     },
+     "MildDemented": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "auc": 1.0,
+      "support": 12
+     },
+     "ModerateDemented": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "auc": 1.0,
+      "support": 12
+     }
+    },
+    "confusion_matrix": [
+     [
+      12,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      12,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      12,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      12
+     ]
+    ],
+    "classes": [
+     "NonDemented",
+     "VeryMildDemented",
+     "MildDemented",
+     "ModerateDemented"
+    ]
+   },
+   "test_uncalibrated_ece": 0.112,
+   "roc": {
+    "NonDemented": {
+     "fpr": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "tpr": [
+      0.0,
+      0.0833,
+      1.0,
+      1.0
+     ]
+    },
+    "VeryMildDemented": {
+     "fpr": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "tpr": [
+      0.0,
+      0.0833,
+      1.0,
+      1.0
+     ]
+    },
+    "MildDemented": {
+     "fpr": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "tpr": [
+      0.0,
+      0.0833,
+      1.0,
+      1.0
+     ]
+    },
+    "ModerateDemented": {
+     "fpr": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "tpr": [
+      0.0,
+      0.0833,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "test_3class": {
+    "n": 48,
+    "accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "macro_specificity": 1.0,
+    "weighted_f1": 1.0,
+    "macro_auc_ovr": 1.0,
+    "cross_entropy": 0.0872,
+    "ece": 0.0818,
+    "per_class": {
+     "NonDemented": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "auc": 1.0,
+      "support": 12
+     },
+     "VeryMildDemented": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "auc": 1.0,
+      "support": 12
+     },
+     "Mild+ModerateDemented": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "auc": 1.0,
+      "support": 24
+     }
+    },
+    "confusion_matrix": [
+     [
+      12,
+      0,
+      0
+     ],
+     [
+      0,
+      12,
+      0
+     ],
+     [
+      0,
+      0,
+      24
+     ]
+    ],
+    "classes": [
+     "NonDemented",
+     "VeryMildDemented",
+     "Mild+ModerateDemented"
+    ]
+   },
+   "train_minutes": 5.14,
+   "gpu": null
+  },
+  "ensemble": {
+   "test": {
+    "n": 48,
+    "accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "macro_specificity": 1.0,
+    "weighted_f1": 1.0,
+    "macro_auc_ovr": 1.0,
+    "cross_entropy": 0.0005,
+    "ece": 0.0005,
+    "per_class": {
+     "NonDemented": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "auc": 1.0,
+      "support": 12
+     },
+     "VeryMildDemented": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "auc": 1.0,
+      "support": 12
+     },
+     "MildDemented": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "auc": 1.0,
+      "support": 12
+     },
+     "ModerateDemented": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "auc": 1.0,
+      "support": 12
+     }
+    },
+    "confusion_matrix": [
+     [
+      12,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      12,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      12,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      12
+     ]
+    ],
+    "classes": [
+     "NonDemented",
+     "VeryMildDemented",
+     "MildDemented",
+     "ModerateDemented"
+    ]
+   },
+   "roc": {
+    "NonDemented": {
+     "fpr": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "tpr": [
+      0.0,
+      0.0833,
+      1.0,
+      1.0
+     ]
+    },
+    "VeryMildDemented": {
+     "fpr": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "tpr": [
+      0.0,
+      0.0833,
+      1.0,
+      1.0
+     ]
+    },
+    "MildDemented": {
+     "fpr": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "tpr": [
+      0.0,
+      0.0833,
+      1.0,
+      1.0
+     ]
+    },
+    "ModerateDemented": {
+     "fpr": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "tpr": [
+      0.0,
+      0.0833,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "test_3class": {
+    "n": 48,
+    "accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0,
+    "macro_specificity": 1.0,
+    "weighted_f1": 1.0,
+    "macro_auc_ovr": 1.0,
+    "cross_entropy": 0.0001,
+    "ece": 0.0001,
+    "per_class": {
+     "NonDemented": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "auc": 1.0,
+      "support": 12
+     },
+     "VeryMildDemented": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "auc": 1.0,
+      "support": 12
+     },
+     "Mild+ModerateDemented": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "auc": 1.0,
+      "support": 24
+     }
+    },
+    "confusion_matrix": [
+     [
+      12,
+      0,
+      0
+     ],
+     [
+      0,
+      12,
+      0
+     ],
+     [
+      0,
+      0,
+      24
+     ]
+    ],
+    "classes": [
+     "NonDemented",
+     "VeryMildDemented",
+     "Mild+ModerateDemented"
+    ]
+   }
+  }
+ }
+}

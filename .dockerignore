@@ -1,0 +1,10 @@
+# Docker build context is the repo root; send only what the API image needs.
+*
+!services/api/requirements.txt
+!services/api/app/**
+!services/api/models/**
+!services/api/scripts/**
+!ml/pyproject.toml
+!ml/README.md
+!ml/alzmri/**
+**/__pycache__
