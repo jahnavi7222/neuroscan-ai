@@ -1,0 +1,20 @@
+# Files uploaded to Cloud Build for the API image (gitignore syntax).
+# Without this file gcloud would fall back to .gitignore and drop the model files.
+*
+!services/
+!services/api/
+!services/api/requirements.txt
+!services/api/Dockerfile
+!services/api/app/
+!services/api/app/**
+!services/api/models/
+!services/api/models/**
+!services/api/scripts/
+!services/api/scripts/**
+!ml/
+!ml/pyproject.toml
+!ml/README.md
+!ml/alzmri/
+!ml/alzmri/**
+!cloudbuild.yaml
+**/__pycache__/
